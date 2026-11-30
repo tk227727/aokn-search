@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1365,
-  "checkedVideos": 1365,
+  "totalVideos": 1366,
+  "checkedVideos": 1366,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8189,6 +8189,12 @@
     },
     "rs44AukeOIU": {
       "title": "【 脱毛サロンシミュレーター 】ピリピリ脱毛タイム！！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "N-neTbHCIew": {
+      "title": "【 振り返り 】ARライブ振り返り&ちょっとした告知！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
