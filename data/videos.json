@@ -22,11 +22,21 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 702,
+      "videoCount": 703,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "GE5592U9ETY",
+      "title": "【 #ホロじゃん 】麻雀だ！！！奏と対戦してくれるおまえら大募集中！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-02T11:31:29Z",
+      "durationSeconds": 5105,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=GE5592U9ETY"
+    },
     {
       "videoId": "N-neTbHCIew",
       "title": "【 振り返り 】ARライブ振り返り&ちょっとした告知！【音乃瀬奏】#ReGLOSS",
