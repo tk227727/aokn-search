@@ -22,11 +22,21 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 703,
+      "videoCount": 704,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "HiwFNUcbY-Q",
+      "title": "【 RESHINE 】骨董品を修復するゲーム！！のんびり遊んでみるー！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-04T13:20:17Z",
+      "durationSeconds": 11200,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=HiwFNUcbY-Q"
+    },
     {
       "videoId": "GE5592U9ETY",
       "title": "【 #ホロじゃん 】麻雀だ！！！奏と対戦してくれるおまえら大募集中！！【音乃瀬奏】#ReGLOSS",
