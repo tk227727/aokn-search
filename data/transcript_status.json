@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1368,
-  "checkedVideos": 1368,
+  "totalVideos": 1369,
+  "checkedVideos": 1369,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8207,6 +8207,12 @@
     },
     "HiwFNUcbY-Q": {
       "title": "【 RESHINE 】骨董品を修復するゲーム！！のんびり遊んでみるー！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "TuRGApkTowA": {
+      "title": "【 Potato Please 】ひたすらポテトの皮をむいていくゲーム、、、【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
