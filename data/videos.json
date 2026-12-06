@@ -22,11 +22,21 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 705,
+      "videoCount": 706,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "chlHgC0-EEU",
+      "title": "【 #ホロ幸運研究所 】ハッピーになれると噂の世界に招待された！！！うおおおお！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-06T12:15:48Z",
+      "durationSeconds": 4148,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=chlHgC0-EEU"
+    },
     {
       "videoId": "TuRGApkTowA",
       "title": "【 Potato Please 】ひたすらポテトの皮をむいていくゲーム、、、【音乃瀬奏】#ReGLOSS",
