@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1370,
-  "checkedVideos": 1370,
+  "totalVideos": 1371,
+  "checkedVideos": 1371,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8219,6 +8219,12 @@
     },
     "chlHgC0-EEU": {
       "title": "【 #ホロ幸運研究所 】ハッピーになれると噂の世界に招待された！！！うおおおお！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "2cVCkC-1YAg": {
+      "title": "【 #ホロおバカ人狼 】バカって言ったやつがバカだから！！！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
