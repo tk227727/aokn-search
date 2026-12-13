@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1371,
-  "checkedVideos": 1371,
+  "totalVideos": 1372,
+  "checkedVideos": 1372,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8225,6 +8225,12 @@
     },
     "2cVCkC-1YAg": {
       "title": "【 #ホロおバカ人狼 】バカって言ったやつがバカだから！！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "T2DsoS5UrlM": {
+      "title": "【 恐応研式 恐怖診断 】恐怖への解像度を上げてみたい！調べるぞー！！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
