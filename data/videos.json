@@ -22,11 +22,21 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 707,
+      "videoCount": 708,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "T2DsoS5UrlM",
+      "title": "【 恐応研式 恐怖診断 】恐怖への解像度を上げてみたい！調べるぞー！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-12T13:57:09Z",
+      "durationSeconds": 6701,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=T2DsoS5UrlM"
+    },
     {
       "videoId": "2cVCkC-1YAg",
       "title": "【 #ホロおバカ人狼 】バカって言ったやつがバカだから！！！【音乃瀬奏】#ReGLOSS",
