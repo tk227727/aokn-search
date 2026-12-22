@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1373,
-  "checkedVideos": 1373,
+  "totalVideos": 1374,
+  "checkedVideos": 1374,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8237,6 +8237,12 @@
     },
     "1yxmJj1QOm8": {
       "title": "【 雑談 】バケーションしてくるよん！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "mqnxE_TK-GM": {
+      "title": "【 雑談 】I am back【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
