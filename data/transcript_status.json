@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1374,
-  "checkedVideos": 1374,
+  "totalVideos": 1375,
+  "checkedVideos": 1375,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8243,6 +8243,12 @@
     },
     "mqnxE_TK-GM": {
       "title": "【 雑談 】I am back【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "ylNrUlOI7EA": {
+      "title": "【 PUKEY GODDESS SHOT TRICK 】悪魔と酒飲みロシアンルーレット？！やってみる！！！！！！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
