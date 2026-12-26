@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1376,
-  "checkedVideos": 1376,
+  "totalVideos": 1377,
+  "checkedVideos": 1377,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8255,6 +8255,12 @@
     },
     "P1mfvW3qnEA": {
       "title": "【 #ホロクリスマス歌枠リレー 】22時から歌うよー！！メリークリスマス！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "rvGIzl-p6jk": {
+      "title": "【 #ホロドリ  】未だエリア３に行けてない人の素材集め【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
