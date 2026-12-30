@@ -22,11 +22,31 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 715,
+      "videoCount": 717,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "TO5QCFV3Lcc",
+      "title": "【 #ホロ鉄千 】チーム弐！！！鉄を集めろおおお！！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-30T14:22:41Z",
+      "durationSeconds": 7882,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=TO5QCFV3Lcc"
+    },
+    {
+      "videoId": "wr90MlFwspM",
+      "title": "【 #ホロドリ  】ちょびっとだけホロドリ3章を進めていく！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2026-12-30T11:08:40Z",
+      "durationSeconds": 3836,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=wr90MlFwspM"
+    },
     {
       "videoId": "ReErTs5nBf8",
       "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお！！【音乃瀬奏】#ReGLOSS #ホロドリ",
