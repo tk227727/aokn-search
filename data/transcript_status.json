@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1379,
-  "checkedVideos": 1379,
+  "totalVideos": 1381,
+  "checkedVideos": 1381,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8273,6 +8273,18 @@
     },
     "ReErTs5nBf8": {
       "title": "【 #運試しポカジャン杯  】ポカジャンしまくるぞおおお！！【音乃瀬奏】#ReGLOSS #ホロドリ",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "TO5QCFV3Lcc": {
+      "title": "【 #ホロ鉄千 】チーム弐！！！鉄を集めろおおお！！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "wr90MlFwspM": {
+      "title": "【 #ホロドリ  】ちょびっとだけホロドリ3章を進めていく！！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
