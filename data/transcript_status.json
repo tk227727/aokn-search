@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalVideos": 1381,
-  "checkedVideos": 1381,
+  "totalVideos": 1382,
+  "checkedVideos": 1382,
   "videos": {
     "QOt5V8Q4OV0": {
       "title": "【#ReGLOSS3周年】ReGLOSS Memorial Award この1年の活動を表彰！",
@@ -8285,6 +8285,12 @@
     },
     "wr90MlFwspM": {
       "title": "【 #ホロドリ  】ちょびっとだけホロドリ3章を進めていく！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "status": "http_error",
+      "httpCode": 401
+    },
+    "iDq7dM5INic": {
+      "title": "【 年越し 】COUNTDOWN LIVE 2026▷2027同時視聴！！【音乃瀬奏】#ReGLOSS",
       "channel": "kanade",
       "status": "http_error",
       "httpCode": 401
