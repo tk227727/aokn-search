@@ -22,11 +22,31 @@
       "handle": "@otonosekanade",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "uploadsPlaylistId": "UUWQtYtq9EOB4-I5P-3fh8lA",
-      "videoCount": 718,
+      "videoCount": 720,
       "autoUpdate": true
     }
   },
   "videos": [
+    {
+      "videoId": "DroSI-xm5Vk",
+      "title": "新年あけましておめでとうございますうううう！！！！【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2027-01-01T12:32:16Z",
+      "durationSeconds": 4600,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=DroSI-xm5Vk"
+    },
+    {
+      "videoId": "TtqN8S9wt4Y",
+      "title": "【 #ホロドリ  】新年一発目はのんびり釣り～【音乃瀬奏】#ReGLOSS",
+      "channel": "kanade",
+      "channelName": "音乃瀬奏",
+      "publishedAt": "2027-01-01T11:04:48Z",
+      "durationSeconds": 3674,
+      "isLiveArchive": true,
+      "url": "https://www.youtube.com/watch?v=TtqN8S9wt4Y"
+    },
     {
       "videoId": "iDq7dM5INic",
       "title": "【 年越し 】COUNTDOWN LIVE 2026▷2027同時視聴！！【音乃瀬奏】#ReGLOSS",
